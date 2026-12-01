@@ -2,19 +2,96 @@
   "source": "https://thehackernews.com/feeds/posts/default/-/Vulnerability?alt=json&max-results=24",
   "sourceTitle": "The Hacker News | #1 Trusted Source for Cybersecurity News",
   "labelUrl": "https://thehackernews.com/search/label/Vulnerability",
-  "sourceUpdatedAt": "2026-11-30T22:08:52.782+05:30",
-  "generatedAt": "2026-11-30T16:58:21.681Z",
+  "sourceUpdatedAt": "2026-12-02T03:35:05.660+05:30",
+  "generatedAt": "2026-12-01T23:55:31.827Z",
   "retentionMonths": 6,
   "maxItems": 12,
   "itemCount": 12,
   "items": [
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5415534810360679961",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows mal",
+      "url": "http://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "publishedAt": "2026-12-01T22:20:26.338+05:30",
+      "updatedAt": "2026-12-01T22:20:26.338+05:30",
+      "author": "Ravie Lakshmanan",
+      "category": "Mobile Security",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s260-e100/whatsapp-ios-exploit.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-549556701732017825",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who c",
+      "url": "http://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "publishedAt": "2026-12-01T22:01:45.059+05:30",
+      "updatedAt": "2026-12-01T22:01:45.060+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s260-e100/uefi.png"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3322016396163020547",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send ",
+      "url": "http://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "publishedAt": "2026-12-01T21:10:23.414+05:30",
+      "updatedAt": "2026-12-01T21:10:23.415+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s260-e100/docker-api.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5767983755140797813",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got ",
+      "url": "http://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "publishedAt": "2026-12-01T15:53:27.262+05:30",
+      "updatedAt": "2026-12-01T16:09:44.963+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s260-e100/ARTEX.gif"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-796999635496708790",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage",
+      "url": "http://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "publishedAt": "2026-12-01T13:08:25.261+05:30",
+      "updatedAt": "2026-12-01T13:19:29.454+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Linux",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s260-e100/usb.png"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-9043777331460120094",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which",
+      "url": "http://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "publishedAt": "2026-12-01T11:50:22.211+05:30",
+      "updatedAt": "2026-12-01T11:50:22.211+05:30",
+      "author": "Ravie Lakshmanan",
+      "category": "Web Security",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s260-e100/wp-rocket.png"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7775112261874042799",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed belo",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "publishedAt": "2026-12-01T10:40:24.030+05:30",
+      "updatedAt": "2026-12-01T11:36:03.369+05:30",
+      "author": "Ravie Lakshmanan",
+      "category": "Web Security",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s260-e100/cisa.png"
+    },
     {
       "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7422854892119183851",
       "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
       "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's securit",
       "url": "http://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
       "publishedAt": "2026-11-30T20:46:38.388+05:30",
-      "updatedAt": "2026-11-30T20:46:38.388+05:30",
+      "updatedAt": "2026-11-30T23:19:32.155+05:30",
       "author": "Ravie Lakshmanan",
       "category": "Cybersecurity News",
       "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s260-e100/rr.jpg"
@@ -62,83 +139,6 @@
       "author": "Ravie Lakshmanan",
       "category": "Cyber Espionage",
       "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s260-e100/data.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2440690570595372344",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL a",
-      "url": "http://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "publishedAt": "2026-11-27T11:18:20.056+05:30",
-      "updatedAt": "2026-11-30T10:58:33.537+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Zero-Day",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s260-e100/cacti.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-708570152287573017",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works ",
-      "url": "http://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "publishedAt": "2026-11-27T01:09:57.629+05:30",
-      "updatedAt": "2026-11-27T01:10:37.222+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Hacking News",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s260-e100/thday.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7018772359339398389",
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. ",
-      "url": "http://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "publishedAt": "2026-11-26T12:32:34.718+05:30",
-      "updatedAt": "2026-11-28T13:31:56.007+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy2EcytpsKiKLhUfvQEADKBG6Ht2NprR2VIhIXPJcNQMIGqKT20l0afBPUVhehKFhRzpkHvl3Qu_qaPjFL3L4UsLYH3L4C1DM63zqskhJV1UAjaPqONaEbNkBFsxVDX2jpPZrMym52WvBx2pHktUiRfdXOcp_23xjTdUOxxjxJtI906XLMmw258Bjah1J2/s260-e100/drupal-rce.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5340787018186578597",
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities ar",
-      "url": "http://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-      "publishedAt": "2026-11-26T12:14:46.906+05:30",
-      "updatedAt": "2026-11-26T20:44:49.131+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Industrial Control Systems",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht82Zul6A6D_rTYZuOr0QQWkA4p8kQXRI-4qAYhdGBdTR0ZNzlHkHCiz3eSv5wm9Gq1rADX0CIEBUu08HBUbWd4fVKtL6f7UrWcaa_nVetYt0DyPj2-f_yM80HEIUbuy57mpftPYHHp1FKCNXvkDnFtsj-V5PWGUvWiNL38OKY3EIKUwKHuoKsIc4oSXeC/s260-e100/mitel.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8498508819692593155",
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerabil",
-      "url": "http://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "publishedAt": "2026-11-25T18:18:54.892+05:30",
-      "updatedAt": "2026-11-28T13:31:26.046+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi8jBS9UW1bUouUo2cLun5A5rtqPOFJoVQctV4ZsoX9uuMottAxM0HLjLZrvTVGU1GtrewszjOwVMBkvHgyFIBsOndc049nwMidNiVnnoKCOePOhy-XDsjiVjxFvubbxn-Z6ca8VJAxxgLmyQ9KGYBRMWV5GP2et02dmXzcG3jKJw1p_njPdaPuJAaxAz1/s260-e100/geoserver.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8099519879169284286",
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-1321",
-      "url": "http://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "publishedAt": "2026-11-25T16:53:26.987+05:30",
-      "updatedAt": "2026-11-26T12:19:22.821+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Web Security",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbChdPRqvJHt9cIG4Z1W9o12tl4thtxIDNNcntDjmIytSIC1PWvOytT0JjY0OJtnba6UVJcEmqNxgOMuWxX2pvNJzjQ70-CIeruqZEDdgaDG66Lv2T6lLMv8cEhrXRie1gcaLz6OoNw6f2822s2yz8jl958kok6WpHmZ7p_n3TRWTdEWSpr1le5T28kFQO/s260-e100/drupal.gif"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2470811389464356254",
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that mainta",
-      "url": "http://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "publishedAt": "2026-11-25T14:36:59.656+05:30",
-      "updatedAt": "2026-11-25T14:36:59.656+05:30",
-      "author": "Swati Khandelwal",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBxy4VIOekOumZfm8RElWJl6ZTKoIJ1QLc3U7ynLQ8p9PCqm_kYX1T-akwbZwbthTYcNwfVW-aWbRB4wIkvbUeM_gvQmnw8EH-hpY0542jCwFUAaI2mNEXGE3dct9K4JKFURV1smdERZlx4tV1zCy3AbS_NwF4o926_KSW-OKMPfDXT2gWbbZ4lKjFm6Y/s260-e100/hex-hack.jpg"
     }
   ]
 }
