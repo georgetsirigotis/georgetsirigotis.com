@@ -1,13 +1,25 @@
 {
   "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
   "sourceTitle": "CISA Catalog of Known Exploited Vulnerabilities",
-  "catalogVersion": "2026.11.30",
-  "sourceReleasedAt": "2026-11-30T19:44:39.2733Z",
-  "generatedAt": "2026-12-03T05:05:00.852Z",
+  "catalogVersion": "2026.12.03",
+  "sourceReleasedAt": "2026-12-03T17:50:29.3601Z",
+  "generatedAt": "2026-12-04T05:59:03.712Z",
   "retentionMonths": 6,
   "maxItems": 12,
   "itemCount": 12,
   "items": [
+    {
+      "cveID": "CVE-2026-87887",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-03",
+      "dueDate": "2026-12-17",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+    },
     {
       "cveID": "CVE-2026-125160",
       "vendorProject": "TYPO3",
@@ -137,18 +149,6 @@
       "dueDate": "2026-11-28",
       "knownRansomwareCampaignUse": "Unknown",
       "shortDescription": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
-    },
-    {
-      "cveID": "CVE-2026-133275",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-11-25",
-      "dueDate": "2026-11-28",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
     }
