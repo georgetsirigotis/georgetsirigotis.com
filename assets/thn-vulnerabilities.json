@@ -2,12 +2,100 @@
   "source": "https://thehackernews.com/feeds/posts/default/-/Vulnerability?alt=json&max-results=24",
   "sourceTitle": "The Hacker News | #1 Trusted Source for Cybersecurity News",
   "labelUrl": "https://thehackernews.com/search/label/Vulnerability",
-  "sourceUpdatedAt": "2026-12-08T22:11:03.556+05:30",
-  "generatedAt": "2026-12-08T16:46:12.452Z",
+  "sourceUpdatedAt": "2026-12-09T22:58:54.117+05:30",
+  "generatedAt": "2026-12-09T18:59:50.701Z",
   "retentionMonths": 6,
   "maxItems": 12,
   "itemCount": 12,
   "items": [
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5588304174988616254",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out",
+      "url": "http://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "publishedAt": "2026-12-09T20:24:01.718+05:30",
+      "updatedAt": "2026-12-09T20:24:01.719+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Linux",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s260-e100/ubuntu-bug.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5846984605537046008",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gViso",
+      "url": "http://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "publishedAt": "2026-12-09T18:10:00.000+05:30",
+      "updatedAt": "2026-12-09T18:10:00.175+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s260-e100/gvisor.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2519528095144727900",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execu",
+      "url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "publishedAt": "2026-12-09T16:56:24.782+05:30",
+      "updatedAt": "2026-12-09T22:45:48.785+05:30",
+      "author": "Ravie Lakshmanan",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s260-e100/nemesiis.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-706147152023033391",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers ",
+      "url": "http://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "publishedAt": "2026-12-09T16:37:42.285+05:30",
+      "updatedAt": "2026-12-09T16:40:02.156+05:30",
+      "author": "Unknown",
+      "category": "Supply Chain Security",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s260-e100/wp-admin.png"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7193495056261635743",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's c",
+      "url": "http://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "publishedAt": "2026-12-09T12:34:21.062+05:30",
+      "updatedAt": "2026-12-09T12:35:11.191+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s260-e100/iis2bleed.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7166651984380402500",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748",
+      "url": "http://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "publishedAt": "2026-12-09T12:12:54.155+05:30",
+      "updatedAt": "2026-12-09T19:18:32.937+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s260-e100/NemesIIS.gif"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7184813325130720437",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 1",
+      "url": "http://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "publishedAt": "2026-12-09T11:52:36.924+05:30",
+      "updatedAt": "2026-12-09T12:34:50.008+05:30",
+      "author": "Ravie Lakshmanan",
+      "category": "Windows Security",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s260-e100/ms-code.png"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8305182086293510829",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Ma",
+      "url": "http://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "publishedAt": "2026-12-09T11:52:09.558+05:30",
+      "updatedAt": "2026-12-09T11:52:09.559+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Enterprise Security",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s260-e100/ivanti-sap.jpg"
+    },
     {
       "id": "tag:blogger.com,1999:blog-4802841478634147276.post-263003993293559970",
       "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
@@ -47,98 +135,10 @@
       "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human gu",
       "url": "http://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
       "publishedAt": "2026-12-07T23:20:04.986+05:30",
-      "updatedAt": "2026-12-07T23:20:04.986+05:30",
+      "updatedAt": "2026-12-09T10:32:10.466+05:30",
       "author": "Ravie Lakshmanan",
       "category": "Cyber Attacks",
       "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s260-e100/apereo.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1614424354197417887",
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What'",
-      "url": "http://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "publishedAt": "2026-12-07T21:42:42.413+05:30",
-      "updatedAt": "2026-12-08T11:13:33.088+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Cybersecurity News",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s260-e100/cyberrecap.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-388985791080227809",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maxi",
-      "url": "http://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "publishedAt": "2026-12-07T18:26:26.804+05:30",
-      "updatedAt": "2026-12-08T11:12:19.382+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s260-e100/teamviewer.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4447843646996240602",
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened an",
-      "url": "http://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "publishedAt": "2026-12-07T11:46:21.133+05:30",
-      "updatedAt": "2026-12-08T11:48:02.894+05:30",
-      "author": "Swati Khandelwal",
-      "category": "Zero-Day",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s260-e100/ms-0day.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1406664258127050194",
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a cas",
-      "url": "http://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "publishedAt": "2026-12-07T11:12:14.908+05:30",
-      "updatedAt": "2026-12-07T11:12:14.909+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s260-e100/apache-submarine.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6785701914481705915",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -",
-      "url": "http://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "publishedAt": "2026-12-05T16:34:59.544+05:30",
-      "updatedAt": "2026-12-05T16:35:14.622+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Cyber Attacks",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s260-e100/open-veeam.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6297593826452537624",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies t",
-      "url": "http://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "publishedAt": "2026-12-05T11:21:09.826+05:30",
-      "updatedAt": "2026-12-05T16:25:15.290+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s260-e100/cisaa.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6133990723612737367",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed i",
-      "url": "http://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "publishedAt": "2026-12-04T12:56:58.282+05:30",
-      "updatedAt": "2026-12-04T12:56:58.282+05:30",
-      "author": "Swati Khandelwal",
-      "category": "Email Security",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s260-e100/zimbra-hacking.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-9074435024610678139",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (K",
-      "url": "http://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "publishedAt": "2026-12-04T09:49:14.586+05:30",
-      "updatedAt": "2026-12-04T09:49:14.587+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s260-e100/ACRONIS-CPANEL.jpg"
     }
   ]
 }
