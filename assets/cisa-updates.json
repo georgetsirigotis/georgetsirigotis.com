@@ -1,13 +1,85 @@
 {
   "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
   "sourceTitle": "CISA Catalog of Known Exploited Vulnerabilities",
-  "catalogVersion": "2026.12.09",
-  "sourceReleasedAt": "2026-12-09T17:20:06.1523Z",
-  "generatedAt": "2026-12-09T18:59:50.028Z",
+  "catalogVersion": "2026.12.10",
+  "sourceReleasedAt": "2026-12-10T20:24:02.0711Z",
+  "generatedAt": "2026-12-10T20:55:31.536Z",
   "retentionMonths": 6,
   "maxItems": 12,
   "itemCount": 12,
   "items": [
+    {
+      "cveID": "CVE-2026-136858",
+      "vendorProject": "JetBrains",
+      "product": "TeamCity",
+      "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
+    },
+    {
+      "cveID": "CVE-2026-147577",
+      "vendorProject": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+    },
+    {
+      "cveID": "CVE-2026-0342",
+      "vendorProject": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-24",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0342"
+    },
+    {
+      "cveID": "CVE-2026-105519",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+    },
+    {
+      "cveID": "CVE-2026-23871",
+      "vendorProject": "Meta Platforms",
+      "product": "WhatsApp",
+      "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.whatsapp.com/security/advisories/2026"
+    },
+    {
+      "cveID": "CVE-2026-52910",
+      "vendorProject": "Linux",
+      "product": "Kernel",
+      "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "knownRansomwareCampaignUse": "Unknown",
+      "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+    },
     {
       "cveID": "CVE-2026-142748",
       "vendorProject": "Microsoft",
@@ -15,7 +87,7 @@
       "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
       "dateAdded": "2026-12-09",
       "dueDate": "2026-12-12",
-      "knownRansomwareCampaignUse": "Unknown",
+      "knownRansomwareCampaignUse": "Known",
       "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
@@ -79,78 +151,6 @@
       "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478"
-    },
-    {
-      "cveID": "CVE-2026-80325",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
-      "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "dateAdded": "2026-12-04",
-      "dueDate": "2026-12-07",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
-    },
-    {
-      "cveID": "CVE-2026-80326",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
-      "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "dateAdded": "2026-12-04",
-      "dueDate": "2026-12-07",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
-    },
-    {
-      "cveID": "CVE-2026-87887",
-      "vendorProject": "Acronis",
-      "product": "Acronis Backup",
-      "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-12-03",
-      "dueDate": "2026-12-17",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
-    },
-    {
-      "cveID": "CVE-2026-125160",
-      "vendorProject": "TYPO3",
-      "product": "TYPO3 CMS",
-      "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
-      "dateAdded": "2026-11-30",
-      "dueDate": "2026-12-14",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
-    },
-    {
-      "cveID": "CVE-2026-61500",
-      "vendorProject": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "dateAdded": "2026-11-30",
-      "dueDate": "2026-12-03",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-      "cveID": "CVE-2026-120705",
-      "vendorProject": "OSGeo",
-      "product": "GeoServer",
-      "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
-      "dateAdded": "2026-11-27",
-      "dueDate": "2026-11-30",
-      "knownRansomwareCampaignUse": "Unknown",
-      "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
     }
   ]
 }
