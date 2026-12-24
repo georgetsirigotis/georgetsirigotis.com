@@ -2,12 +2,67 @@
   "source": "https://thehackernews.com/feeds/posts/default/-/Vulnerability?alt=json&max-results=24",
   "sourceTitle": "The Hacker News | #1 Trusted Source for Cybersecurity News",
   "labelUrl": "https://thehackernews.com/search/label/Vulnerability",
-  "sourceUpdatedAt": "2026-12-23T17:46:48.195+05:30",
-  "generatedAt": "2026-12-23T12:21:32.032Z",
+  "sourceUpdatedAt": "2026-12-24T17:20:43.738+05:30",
+  "generatedAt": "2026-12-24T12:31:03.374Z",
   "retentionMonths": 6,
   "maxItems": 12,
   "itemCount": 12,
   "items": [
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4635151500471084307",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host ",
+      "url": "http://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "publishedAt": "2026-12-24T14:54:16.097+05:30",
+      "updatedAt": "2026-12-24T14:54:16.097+05:30",
+      "author": "Ravie Lakshmanan",
+      "category": "Zero-Day",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s260-e100/trellix.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1176628521616954749",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session ",
+      "url": "http://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "publishedAt": "2026-12-24T12:02:03.680+05:30",
+      "updatedAt": "2026-12-24T12:02:03.680+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s260-e100/windows-smb.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7363959903819321950",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affe",
+      "url": "http://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "publishedAt": "2026-12-23T21:39:00.961+05:30",
+      "updatedAt": "2026-12-24T10:14:39.477+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Database Security",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s260-e100/mongodb.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1709651507164175018",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with t",
+      "url": "http://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "publishedAt": "2026-12-23T21:13:25.465+05:30",
+      "updatedAt": "2026-12-23T21:13:25.465+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s260-e100/grafana.jpg"
+    },
+    {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7671818861648949799",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerabl",
+      "url": "http://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "publishedAt": "2026-12-23T18:26:04.485+05:30",
+      "updatedAt": "2026-12-23T18:26:04.485+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Vulnerability",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s260-e100/dnssec.jpg"
+    },
     {
       "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3191072452196991352",
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -84,61 +139,6 @@
       "author": "Swati Khandelwal",
       "category": "Linux",
       "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s260-e100/linux-tcp%20%281%29.png"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5783159211944132541",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of ",
-      "url": "http://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "publishedAt": "2026-12-19T12:19:06.596+05:30",
-      "updatedAt": "2026-12-19T12:19:06.597+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Cyber Attacks",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s260-e100/whm.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2410060524209445918",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabi",
-      "url": "http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "publishedAt": "2026-12-18T23:14:35.598+05:30",
-      "updatedAt": "2026-12-21T11:51:56.916+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s260-e100/colab.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4179398559668539011",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open",
-      "url": "http://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "publishedAt": "2026-12-18T17:32:23.418+05:30",
-      "updatedAt": "2026-12-18T23:32:28.294+05:30",
-      "author": "Swati Khandelwal",
-      "category": "AI Security",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s260-e100/litellm.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2921993311894471510",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip I",
-      "url": "http://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "publishedAt": "2026-12-18T16:43:35.991+05:30",
-      "updatedAt": "2026-12-18T16:43:35.991+05:30",
-      "author": "Swati Khandelwal",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s260-e100/apache-traffic.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2298980832362942417",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Th",
-      "url": "http://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "publishedAt": "2026-12-18T14:26:08.125+05:30",
-      "updatedAt": "2026-12-18T16:57:39.545+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Vulnerability",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s260-e100/ping-drupal.jpg"
     }
   ]
 }
