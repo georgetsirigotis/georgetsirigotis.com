@@ -2,19 +2,30 @@
   "source": "https://thehackernews.com/feeds/posts/default/-/Vulnerability?alt=json&max-results=24",
   "sourceTitle": "The Hacker News | #1 Trusted Source for Cybersecurity News",
   "labelUrl": "https://thehackernews.com/search/label/Vulnerability",
-  "sourceUpdatedAt": "2027-01-01T19:08:31.646+05:30",
-  "generatedAt": "2027-01-01T13:42:28.560Z",
+  "sourceUpdatedAt": "2027-01-02T17:47:47.010+05:30",
+  "generatedAt": "2027-01-02T12:17:48.361Z",
   "retentionMonths": 6,
   "maxItems": 12,
   "itemCount": 12,
   "items": [
     {
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8136534810767559880",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those use",
+      "url": "http://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "publishedAt": "2027-01-02T17:30:38.044+05:30",
+      "updatedAt": "2027-01-02T17:30:38.044+05:30",
+      "author": "Swati Khandelwal",
+      "category": "Data Breach",
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw02BlPmqsiAOIRGNyLAzDpS4blG4Vo8FrA0NlrOaf2Dwzw-NZhyphenhyphenisgC1aJdeU2p97bpZFoFWhrrVshK4_YAuII9gb3keD51B1QWecbaJMgl8-JNuK-6bgv9Av1s1cK5MA9r-zQj_VY2-qNv3C4oUY3eznpigvgEgDp87alwqY1UYpAoimwIgMbIK2oKM/s260-e100/almalinux.jpg"
+    },
+    {
       "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3051672074570451126",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit ",
       "url": "http://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "publishedAt": "2027-01-01T12:32:29.814+05:30",
-      "updatedAt": "2027-01-01T19:07:22.502+05:30",
+      "updatedAt": "2027-01-02T16:49:10.917+05:30",
       "author": "Ravie Lakshmanan",
       "category": "Vulnerability",
       "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s260-e100/1000136494.png"
@@ -128,17 +139,6 @@
       "author": "Ravie Lakshmanan",
       "category": "Vulnerability",
       "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s260-e100/php-code.jpg"
-    },
-    {
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6242037666850525537",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical fun",
-      "url": "http://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "publishedAt": "2026-12-29T13:20:25.636+05:30",
-      "updatedAt": "2026-12-29T17:15:18.519+05:30",
-      "author": "Ravie Lakshmanan",
-      "category": "Artificial Intelligence",
-      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s260-e100/byte.jpg"
     }
   ]
 }
